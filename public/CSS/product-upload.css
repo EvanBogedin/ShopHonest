@@ -1,0 +1,184 @@
+@import url("https://fonts.googleapis.com/css2?family=Crimson+Text:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&family=Kaisei+Decol&family=Roboto+Mono:ital,wght@0,100..700;1,100..700&display=swap");
+
+/* General Styles */
+body {
+  font-family: "Kaisei Decol", sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #fff;
+}
+
+/* Header Styles */
+.header {
+  width: 100%;
+  background-color: transparent;
+  text-align: center;
+}
+
+.navigation {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 30px;
+}
+
+.title {
+  font-size: 52px;
+  font-weight: 400;
+  margin: 20px 0;
+}
+
+.title a {
+  text-decoration: none;
+  color: #000;
+}
+
+.title a:hover {
+  color: #414141;
+  text-decoration: none;
+}
+
+.links {
+  display: flex;
+  /* gap: 10px; */
+}
+
+.links ul {
+  display: inline;
+  margin: 0 10px;
+  font-size: 20px;
+}
+
+.links a {
+  text-decoration: none;
+  color: #000;
+  font-weight: bold;
+}
+
+.links a:hover {
+  color: #555;
+}
+
+.icons {
+  display: flex;
+  /* gap: 20px; */
+}
+
+.icons ul {
+  display: inline;
+  margin: 0 10px;
+}
+
+.icons a {
+  text-decoration: none;
+  color: #000;
+  font-size: 24px;
+}
+
+.icons a:hover {
+  color: #555;
+}
+
+.header-image {
+  width: calc(100% - 200px);
+  margin: 20px 20px;
+  height: auto;
+}
+
+hr {
+  border: 0.5px solid #000;
+  width: calc(100% - 60px);
+}
+
+/* Upload Form Styles */
+.upload-container {
+  max-width: 600px;
+  margin: 50px auto;
+  padding: 20px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  background-color: #f9f9f9;
+  font-family: "Crimson Text", serif;
+}
+
+.upload-container h2 {
+  text-align: center;
+  font-size: 24px;
+  margin-bottom: 20px;
+}
+
+.upload-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+label {
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 5px;
+}
+
+input,
+textarea {
+  padding: 10px;
+  font-size: 14px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+textarea {
+  resize: none;
+}
+
+button {
+  padding: 12px 20px;
+  font-size: 16px;
+  background-color: #000;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  text-transform: uppercase;
+  font-family: "Roboto Mono", monospace;
+}
+
+/*button:hover {
+  background-color: #444;
+}*/
+
+.user-info {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
+
+.user-info input {
+  padding: 15px;
+  font-size: 16px;
+  width: 250px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-family: "Kaisei Decol", sans-serif;
+}
+
+.user-info button {
+  padding: 15px 20px;
+  font-size: 16px;
+  background-color: #000;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-family: "Kaisei Decol", sans-serif;
+}
+
+.user-info button:hover {
+  background-color: #444;
+}

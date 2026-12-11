@@ -1,0 +1,128 @@
+/* Global Styles for Create Account Page */
+.login-container {
+    width: 100%;
+    max-width: 400px;
+    padding: 2rem;
+    text-align: left;
+    margin: 0 auto;
+}
+
+.login-container h2 {
+    font-size: 2rem;
+    font-weight: 500;
+    margin-bottom: 1.5rem;
+    color: #000;
+}
+
+/* Features section in one line */
+.features {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 2rem;
+    text-align: left;
+}
+
+.features p {
+    font-size: 0.9rem;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin: 0;
+}
+
+.features i {
+    font-size: 18px;
+}
+
+.login-container form {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.login-container input[type="text"],
+.login-container input[type="password"],
+.login-container input[type="email"] {
+    padding: 0.8rem;
+    border: 1px solid #ccc;
+    font-size: 1rem;
+    background-color: #fff;
+    box-sizing: border-box;
+}
+
+.login-container input[type="text"]:focus,
+.login-container input[type="password"]:focus,
+.login-container input[type="email"]:focus {
+    outline: none;
+    border-color: #000;
+}
+
+.login-container button {
+    padding: 1rem;
+    background-color: #000;
+    color: #fff;
+    font-size: 1rem;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    box-sizing: border-box;
+}
+
+.login-container button:hover {
+    background-color: #333;
+}
+
+.create-account-btn {
+    margin-top: 1rem;
+    background-color: #fff;
+    color: #000;
+    border: 1px solid #000;
+    padding: 1rem;
+    box-sizing: border-box;
+}
+
+.create-account-btn:hover {
+    background-color: gray;
+}
+
+.alternative-action {
+    text-align: center;
+    font-size: 0.9rem;
+    margin-top: 1rem;
+}
+
+.alternative-action a {
+    color: #000;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.alternative-action a:hover {
+    text-decoration: underline;
+}
+
+/* Text below confirm password in smaller font */
+.small-text {
+    font-size: 0.8rem;
+    color: #666;
+    margin-top: 0.5rem;
+}
+
+/* Checkbox section */
+.checkbox-container {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 0.8rem;
+    color: #333;
+}
+
+.checkbox-container input {
+    margin: 0;
+    transform: scale(1.1);
+}
+
+.checkbox-container label {
+    font-size: 0.8rem;
+    color: #333;
+}

@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ShopHonest</title>
+    <!-- importing icons -->
+    <link
+      href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css"
+      rel="stylesheet"
+    />
+    <!-- css link -->
+    <link rel="stylesheet" href="../CSS/standard.css" />
+    <link rel="stylesheet" href="../CSS/single-product-page.css" />
+    <link rel="stylesheet" href="../CSS/navbar.css" />
+    <link rel="stylesheet" href="../CSS/write-review.css" />
+    <script src="../js/single-product-page.js"></script>
+    <script src="../js/write-review.js"></script>
+  </head>
+  <body>
+    <div class="review-container">
+      <form id="review-form">
+        <label for="name">Name:</label>
+        <input type="text" id="name" required />
+
+        <label for="date">Date:</label>
+        <input type="date" id="date" required />
+
+        <label for="review">Your Review:</label>
+        <textarea id="review" rows="5" required></textarea>
+
+        <button type="submit">Submit Review</button>
+      </form>
+    </div>
+
+    <header class="header">
+      <nav class="navigation">
+        <button id="menuToggle" class="menu-button">
+          <div class="bar"></div>
+          <div class="bar"></div>
+          <div class="bar"></div>
+        </button>
+
+        <div id="menuContent" class="links dropdown">
+          <ul>
+            <a href="products.html">Products</a>
+          </ul>
+          <ul>
+            <a href="about.html">About</a>
+          </ul>
+          <ul>
+            <a href="contact.html">Contact</a>
+          </ul>
+          <ul>
+            <a href="login.html">Sign In</a>
+          </ul>
+          <ul>
+            <a href="product-upload.html">Upload</a>
+          </ul>
+        </div>
+
+        <h1 class="title"><a href="../index.html">「ShopHonest」</a></h1>
+        <div id="icons" class="icons">
+          <ul>
+            <a href="#"><i class="bx bxl-instagram"></i></a>
+          </ul>
+          <ul>
+            <a href="#"><i class="bx bxl-twitter"></i></a>
+          </ul>
+          <ul>
+            <a href="#"><i class="bx bx-shopping-bag"></i></a>
+          </ul>
+        </div>
+      </nav>
+      <script src="../js/navbar.js"></script>
+      <hr />
+    </header>
+
+    <main>
+      <div class="product-info">
+        <div class="left-wrapper">
+          <img id="image" src="../assets/Images/1.png" alt="blue top" />
+        </div>
+        <div class="right-wrapper">
+          <h2 id="title"><img src="../Assets/Images/loading-text-small.gif" style="opacity: .25;" alt="loading title"></h2>
+
+          <h2>
+            <span id="price"><img src="../Assets/Images/loading-text-extra-small.gif" style="opacity: .25" alt="loading price"></span> <!-- <span id="sale_price"><img src="../Assets/Images/loading-text-extra-small.gif" style="opacity: .25" alt="loading price"></span> -->
+          </h2>
+
+          <div class="star-ratings">
+            <h3><a href="#">Reviews [0]</a></h3>
+          </div>
+          <h3>Description</h3>
+          <div class="description">
+            <img src="../Assets/Images/loading-text.gif" style="opacity: .25;" alt="loading discription">
+          </div>
+          <h3>Details</h3>
+          <ul>
+            <li>100% Cotton</li>
+            <li>Machine Wash Cold</li>
+            <li>Tumble Dry Low</li>
+          </ul>
+          <button type="submit">Add to Bag</button>
+        </div>
+      </div>
+      <hr />
+      <!-- REVIEWS -->
+      <div class="show-reviews">
+        <div class="review-nav">
+          <p>Reviews</p>
+          <p><a id="review-button">Write a Review</a></p>
+          <!-- <button id="review-button">Write a Review</button> -->
+        </div>
+        <div class="product-reviews">
+            <!--
+            <div class="review">
+            <div class="review-header">
+              <p class="reviewer">John Doe</p>
+              <div class="spam-score-container">
+              <span>Spam Score:</span>
+              <div class="spam-score-circle">5%</div>
+              </div>
+            </div>
+            <p class="date">01/22/2025</p>
+            <p class="text">
+              Amazing product! The quality is excellent, and delivery was fast.
+            </p>
+            </div>
+            <div class="review">
+            <div class="review-header">
+              <p class="reviewer">Jane Smith</p>
+              <div class="spam-score-container">
+              <span>Spam Score:</span>
+              <div class="spam-score-circle">20%</div>
+              </div>
+            </div>
+            -->
+            <p class="date">01/21/2025</p>
+            <p class="text">Great value for the price. Highly recommend!</p>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <footer>
+      <hr />
+      <div class="footer-info">
+        <h3>Enter your email to receive 15% off your first order.</h3>
+      </div>
+      <div class="user-info">
+        <form action="#">
+          <input
+            type="email"
+            name="email"
+            id="email"
+            placeholder="shophonest@ou.com"
+          />
+        </form>
+        <button type="submit">Sign Up</button>
+      </div>
+      <div class="footer-icons">
+        <ul>
+          <a href="#"><i class="bx bxl-instagram"></i></a>
+        </ul>
+        <ul>
+          <a href="#"><i class="bx bxl-twitter"></i></a>
+        </ul>
+      </div>
+    </footer>
+  </body>
+</html>

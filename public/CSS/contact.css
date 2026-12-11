@@ -1,0 +1,80 @@
+/* Footer Styles */
+footer {
+  padding: 100px;
+  text-align: center;
+  font-family: "Kaisei Decol", sans-serif;
+}
+
+.footer-info h3 {
+  font-size: 18px;
+  margin: 50px;
+}
+
+.contact-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 15px;
+}
+
+.contact-section h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.contact-section p {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.contact-section form {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  max-width: 600px;
+}
+
+.contact-section label {
+  margin: 10px 0 5px 0;
+}
+
+.contact-section input,
+.contact-section textarea {
+  padding: 10px;
+  margin-bottom: 10px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.contact-section button {
+  padding: 10px 20px;
+  background-color: #000;
+  color: white;
+  border: none;
+  cursor: pointer;
+  align-self: center;
+}
+
+.contact-section button:hover {
+  background-color: #333;
+}
+
+.contact-section ul {
+  list-style: none;
+  padding: 0;
+  margin: 20px 0;
+  text-align: center;
+}
+
+.contact-section li {
+  margin: 10px 0;
+}
+
+.contact-section a {
+  color: #000;
+  text-decoration: none;
+}
+
+.contact-section a:hover {
+  text-decoration: underline;
+}

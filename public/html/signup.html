@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ShopHonest</title>
+    <!-- importing icons -->
+    <link
+      href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css"
+      rel="stylesheet"
+    />
+    <!-- Link to CSS file -->
+    <link rel="stylesheet" href="../CSS/standard.css" />
+    <link href="../CSS/signup.css" rel="stylesheet" />
+    <link rel="stylesheet" href="../CSS/navbar.css" />
+    <script src="../js/signup.js"></script>
+  </head>
+  <body>
+    <header class="header">
+      <nav class="navigation">
+        <button id="menuToggle" class="menu-button">
+          <div class="bar"></div>
+          <div class="bar"></div>
+          <div class="bar"></div>
+        </button>
+
+        <div id="menuContent" class="links dropdown">
+          <ul>
+            <a href="products.html">Products</a>
+          </ul>
+          <ul>
+            <a href="about.html">About</a>
+          </ul>
+          <ul>
+            <a href="contact.html">Contact</a>
+          </ul>
+          <ul>
+            <a href="login.html">Sign In</a>
+          </ul>
+          <ul>
+            <a href="product-upload.html">Upload</a>
+          </ul>
+        </div>
+
+        <h1 class="title"><a href="../index.html">「ShopHonest」</a></h1>
+        <div id="icons" class="icons">
+          <ul>
+            <a href="#"><i class="bx bxl-instagram"></i></a>
+          </ul>
+          <ul>
+            <a href="#"><i class="bx bxl-twitter"></i></a>
+          </ul>
+          <ul>
+            <a href="#"><i class="bx bx-shopping-bag"></i></a>
+          </ul>
+        </div>
+      </nav>
+      <script src="../js/navbar.js"></script>
+      <hr />
+    </header>
+
+    <!-- Create Account Page -->
+    <div class="login-container">
+      <h2>Create Account</h2>
+      <div class="features">
+        <p><i class="bx bx-shopping-bag"></i> Check out faster</p>
+        <p><i class="bx bx-box"></i> Easily track your orders</p>
+        <p><i class="bx bx-check"></i> Get verified reviews</p>
+      </div>
+      <!-- Create Account Form -->
+      <form id="create-account-form">
+        <input
+          type="text"
+          id="username"
+          placeholder="Enter your username"
+          required
+        />
+        <input
+          type="password"
+          id="password"
+          placeholder="Enter your password"
+          required
+        />
+        <input
+          type="password"
+          id="confirm-password"
+          placeholder="Confirm your password"
+          required
+        />
+        <input
+          type="email"
+          id="email"
+          placeholder="Enter your email"
+          required
+        />
+        <!-- Text below confirm password -->
+        <p class="small-text">
+          By creating an account, you agree to ShopHonest's notice of Privacy
+          Practices and Terms of Use.
+        </p>
+        <!-- Subscribe Checkbox -->
+        <div class="checkbox-container">
+          <input type="checkbox" id="subscribe" />
+          <label for="subscribe"
+            >Subscribe to text messages and we'll send updates about sales and
+            offers, new arrivals, and important account information right to
+            your phone.</label
+          >
+        </div>
+
+        <button class="create-account-btn" type="submit">Create Account</button>
+      </form>
+
+      <div class="alternative-action">
+        <p>Already have an account? <a href="#">Sign in</a></p>
+      </div>
+    </div>
+  </body>
+</html>

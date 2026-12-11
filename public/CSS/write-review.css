@@ -1,0 +1,82 @@
+/* Global Styles for Review Page */
+.review-container {
+    width: 100%;
+    max-width: 400px;
+    padding: 2rem;
+    text-align: left;
+    margin: 0 auto;
+
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.25);
+    opacity: 0;
+    transition: opacity 0.5s ease-in-out;
+}
+
+.review-container.show {
+  opacity: 1;
+}
+
+.review-container h2 {
+    font-size: 2rem;
+    font-weight: 500;
+    margin-bottom: 1.5rem;
+    color: #000;
+}
+
+/* Form styling */
+.review-container form {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.review-container input[type="text"],
+.review-container input[type="date"],
+.review-container textarea {
+    padding: 0.8rem;
+    border: 1px solid #ccc;
+    font-size: 1rem;
+    background-color: #fff;
+    box-sizing: border-box;
+    font-family: "Kaisei Decol", sans-serif;
+}
+
+.review-container input[type="text"]:focus,
+.review-container input[type="date"]:focus,
+.review-container textarea:focus {
+    outline: none;
+    border-color: #000;
+}
+
+.review-container button {
+    padding: 1rem;
+    background-color: #000;
+    color: #fff;
+    font-size: 1rem;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    box-sizing: border-box;
+    font-family: "Kaisei Decol", sans-serif;
+}
+
+.review-container button:hover {
+    background-color: #333;
+}
+
+/* Textarea resize control */
+.review-container textarea {
+    resize: vertical;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+    .review-container {
+        padding: 1rem;
+    }
+}

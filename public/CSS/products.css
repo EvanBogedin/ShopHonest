@@ -1,0 +1,105 @@
+/* Main Section Styles */
+.product-images {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  padding: 40px;
+}
+
+.group {
+  text-align: center;
+  width: 300px;
+  margin-bottom: 20px;
+}
+
+.clothing-item {
+  width: 100%;
+  height: 200px;
+  object-fit: contain;
+}
+
+.description {
+  font-family: "Crimson Text", serif;
+  font-size: 18px;
+  margin: 5px;
+  line-height: 0.2;
+  text-align: left;
+}
+
+.description span {
+  text-decoration: line-through;
+  color: #888;
+}
+
+a {
+  text-decoration: none;
+  color: #000;
+  transition: color 0.3s ease;
+}
+
+a:hover {
+  color: #5a5a5a;
+}
+
+/* Footer Styles */
+footer {
+  padding: 100px;
+  text-align: center;
+  font-family: "Kaisei Decol", sans-serif;
+}
+
+.footer-info h3 {
+  font-size: 18px;
+  margin: 50px;
+}
+
+.user-info {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
+
+.user-info input {
+  padding: 15px;
+  font-size: 16px;
+  width: 250px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-family: "Kaisei Decol", sans-serif;
+}
+
+.user-info button {
+  padding: 15px 20px;
+  font-size: 16px;
+  background-color: #000;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-family: "Kaisei Decol", sans-serif;
+}
+
+.user-info button:hover {
+  background-color: #444;
+}
+
+.footer-icons {
+  margin-top: 50px; /* Added space above the icons */
+}
+
+.footer-icons ul {
+  display: inline;
+  margin: 0 10px;
+}
+
+.footer-icons a {
+  text-decoration: none;
+  color: #000;
+  font-size: 24px;
+}
+
+.footer-icons a:hover {
+  color: #555;
+}

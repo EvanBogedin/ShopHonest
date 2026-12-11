@@ -1,0 +1,100 @@
+/* Style the hamburger button */
+.menu-button {
+  background: none;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  padding: 10px;
+}
+
+/* Hamburger lines */
+.menu-button .bar {
+  width: 30px;
+  height: 4px;
+  background-color: black;
+}
+
+/* Dropdown Menu */
+.dropdown {
+  position: absolute;
+  left: 10px; /* JavaScript will adjust this dynamically */
+  background: white;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.2);
+  width: 150px;
+  display: none;
+  padding: 10px;
+}
+
+/* Dropdown Links */
+.dropdown ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  font-size: 20px;
+}
+
+.dropdown ul a {
+  display: block;
+  padding: 8px;
+  text-decoration: none;
+  color: black;
+  font-weight: bold;
+}
+
+.dropdown ul a:hover {
+  background: #f0f0f0;
+}
+
+/* Style the nav bar itself */
+.navigation {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px;
+  background-color: white;
+}
+
+/* Style for the title */
+.title {
+  flex-grow: 1;
+  text-align: center;
+  font-size: 52px;
+  font-weight: 400;
+  margin: 20px 0;
+}
+
+.title a {
+  text-decoration: none;
+  color: #000;
+}
+
+.title a:hover {
+  color: #414141;
+  text-decoration: none;
+}
+
+/* Style for icons */
+.icons {
+  display: flex;
+  gap: 5px;
+  padding: 10px;
+}
+
+.icons ul {
+  padding: 0px;
+  margin: 0px;
+}
+
+.icons a {
+  text-decoration: none;
+  color: #000;
+  font-size: 24px;
+}
+
+.icons a:hover {
+  color: #555;
+}

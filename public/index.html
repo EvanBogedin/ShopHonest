@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ShopHonest</title>
+    <!-- importing icons -->
+    <link
+      href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css"
+      rel="stylesheet"
+    />
+    <!-- css link -->
+    <link rel="stylesheet" href="CSS/standard.css" />
+    <link rel="stylesheet" href="CSS/index.css" />
+    <link rel="stylesheet" href="CSS/navbar.css" />
+  </head>
+
+  <body>
+    <header class="header">
+      <nav class="navigation">
+        <button id="menuToggle" class="menu-button">
+          <div class="bar"></div>
+          <div class="bar"></div>
+          <div class="bar"></div>
+        </button>
+
+        <div id="menuContent" class="links dropdown">
+          <ul>
+            <a href="html/products.html">Products</a>
+          </ul>
+          <ul>
+            <a href="html/about.html">About</a>
+          </ul>
+          <ul>
+            <a href="html/contact.html">Contact</a>
+          </ul>
+          <ul>
+            <a href="html/login.html">Sign In</a>
+          </ul>
+          <ul>
+            <a href="html/product-upload.html">Upload</a>
+          </ul>
+        </div>
+
+        <h1 class="title"><a href="index.html">「ShopHonest」</a></h1>
+        <div id="icons" class="icons">
+          <ul>
+            <a href="#"><i class="bx bxl-instagram"></i></a>
+          </ul>
+          <ul>
+            <a href="#"><i class="bx bxl-twitter"></i></a>
+          </ul>
+          <ul>
+            <a href="#"><i class="bx bx-shopping-bag"></i></a>
+          </ul>
+        </div>
+      </nav>
+      <script src="js/navbar.js"></script>
+
+      <img src="Assets/Images/header-image.jpg" class="header-image" />
+      <hr />
+    </header>
+
+    <main>
+      <div class="product-images">
+        <div class="group">
+          <img class="clothing-item" src="Assets/Images/1.png" />
+          <div class="description">
+            <p>Loose Fit Poplin Shirt</p>
+            <p>$32.00 <span>$39.99</span></p>
+          </div>
+        </div>
+        <div class="group">
+          <img class="clothing-item" src="Assets/Images/2.png" />
+          <div class="description">
+            <p>Pointelle-Knit Polo Shirt</p>
+            <p>$32.00 <span>$39.99</span></p>
+          </div>
+        </div>
+        <div class="group">
+          <img class="clothing-item" src="Assets/Images/3.png" />
+          <div class="description">
+            <p>Cable-Knit Cardigan</p>
+            <p>$28.00 <span>$34.99</span></p>
+          </div>
+        </div>
+        <div class="group">
+          <img class="clothing-item" src="Assets/Images/4.png" />
+          <div class="description">
+            <p>Napped Tie-Belt Jacket</p>
+            <p>$44.00 <span>$54.99</span></p>
+          </div>
+        </div>
+        <div class="group">
+          <img class="clothing-item" src="Assets/Images/5.png" />
+          <div class="description">
+            <p>Fine-Knit Polo Shirt</p>
+            <p>$36.00 <span>$44.99</span></p>
+          </div>
+        </div>
+        <div class="group">
+          <img class="clothing-item" src="Assets/Images/6.png" />
+          <div class="description">
+            <p>Relaxed Fit Tapered Pants</p>
+            <p>$36.00 <span>$44.99</span></p>
+          </div>
+        </div>
+        <div class="group">
+          <img class="clothing-item" src="Assets/Images/7.png" />
+          <div class="description">
+            <p>Sweatshirt with Text Motif</p>
+            <p>$24.00 <span>$29.99</span></p>
+          </div>
+        </div>
+        <div class="group">
+          <img class="clothing-item" src="Assets/Images/8.png" />
+          <div class="description">
+            <p>Button-Detail Ribbed Top</p>
+            <p>$20.00 <span>$24.99</span></p>
+          </div>
+        </div>
+      </div>
+    </main>
+  </body>
+
+  <footer>
+    <hr />
+    <div class="footer-info">
+      <h3>Enter your email to receive 15% off your first order.</h3>
+    </div>
+    <!-- user email input -->
+    <div class="user-info">
+      <form action="#">
+        <input
+          type="email"
+          name="email"
+          id="email"
+          placeholder="shophonest@ou.com"
+        />
+      </form>
+      <button type="submit">Sign Up</button>
+    </div>
+    <!-- insta/twit icons -->
+    <div class="footer-icons">
+      <ul>
+        <a href="#"><i class="bx bxl-instagram"></i></a>
+      </ul>
+      <ul>
+        <a href="#"><i class="bx bxl-twitter"></i></a>
+      </ul>
+    </div>
+  </footer>
+</html>

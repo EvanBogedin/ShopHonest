@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Upload Product - ShopHonest</title>
+    <link
+      href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../CSS/standard.css" />
+    <link rel="stylesheet" href="../CSS/product-upload.css" />
+    <link rel="stylesheet" href="../CSS/navbar.css" />
+    <script src="../js/product-upload.js"></script>
+  </head>
+  <body>
+    <header class="header">
+      <nav class="navigation">
+        <button id="menuToggle" class="menu-button">
+          <div class="bar"></div>
+          <div class="bar"></div>
+          <div class="bar"></div>
+        </button>
+
+        <div id="menuContent" class="links dropdown">
+          <ul>
+            <a href="products.html">Products</a>
+          </ul>
+          <ul>
+            <a href="about.html">About</a>
+          </ul>
+          <ul>
+            <a href="contact.html">Contact</a>
+          </ul>
+          <ul>
+            <a href="login.html">Sign In</a>
+          </ul>
+          <ul>
+            <a href="product-upload.html">Upload</a>
+          </ul>
+        </div>
+
+        <h1 class="title"><a href="../index.html">「ShopHonest」</a></h1>
+        <div id="icons" class="icons">
+          <ul>
+            <a href="#"><i class="bx bxl-instagram"></i></a>
+          </ul>
+          <ul>
+            <a href="#"><i class="bx bxl-twitter"></i></a>
+          </ul>
+          <ul>
+            <a href="#"><i class="bx bx-shopping-bag"></i></a>
+          </ul>
+        </div>
+      </nav>
+      <script src="../js/navbar.js"></script>
+      <hr />
+    </header>
+
+    <main>
+      <div class="upload-container">
+        <h2>Upload a New Product</h2>
+        <form class="upload-form">
+          <div class="form-group">
+            <label for="product-image">Product Image</label>
+            <input
+              type="file"
+              id="product-image"
+              name="product-image"
+              accept="image/*"
+              required
+            />
+          </div>
+          <div class="form-group">
+            <label for="product-name">Product Name</label>
+            <input
+              type="text"
+              id="product-name"
+              name="product-name"
+              placeholder="Enter product name"
+              required
+            />
+          </div>
+          <div class="form-group">
+            <label for="product-description">Description</label>
+            <textarea
+              id="product-description"
+              name="product-description"
+              placeholder="Enter product description"
+              rows="4"
+              required
+            ></textarea>
+          </div>
+          <div class="form-group">
+            <label for="product-details">Details</label>
+            <textarea
+              id="product-details"
+              name="product-details"
+              placeholder="Enter product details (e.g., materials, care instructions)"
+              rows="3"
+              required
+            ></textarea>
+          </div>
+          <div class="form-group">
+            <label for="product-price">Price ($)</label>
+            <input
+              type="number"
+              id="product-price"
+              name="product-price"
+              placeholder="Enter product price"
+              step="0.01"
+              required
+            />
+          </div>
+          <button type="submit">Upload Product</button>
+        </form>
+      </div>
+    </main>
+
+    <footer>
+      <hr />
+      <div class="footer-info">
+        <h3>Enter your email to receive 15% off your first order.</h3>
+      </div>
+      <!-- user email input -->
+      <div class="user-info">
+        <form action="#">
+          <input
+            type="email"
+            name="email"
+            id="email"
+            placeholder="shophonest@ou.com"
+          />
+        </form>
+        <button type="submit">Sign Up</button>
+      </div>
+      <!-- insta/twit icons -->
+      <div class="footer-icons">
+        <ul>
+          <a href="#"><i class="bx bxl-instagram"></i></a>
+        </ul>
+        <ul>
+          <a href="#"><i class="bx bxl-twitter"></i></a>
+        </ul>
+      </div>
+    </footer>
+  </body>
+</html>

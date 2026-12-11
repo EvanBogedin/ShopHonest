@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ShopHonest</title>
+    <!-- importing icons -->
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet" />
+    <!-- CSS links -->
+    <link rel="stylesheet" href="../CSS/standard.css" />
+    <link href="../CSS/login.css" rel="stylesheet" />
+    <link rel="stylesheet" href="../CSS/navbar.css" />
+    <script src="../js/login.js" defer></script>
+  </head>
+  <body>
+    <header class="header">
+      <nav class="navigation">
+        <button id="menuToggle" class="menu-button">
+          <div class="bar"></div>
+          <div class="bar"></div>
+          <div class="bar"></div>
+        </button>
+
+        <div id="menuContent" class="links dropdown">
+          <ul>
+            <a href="products.html">Products</a>
+          </ul>
+          <ul>
+            <a href="about.html">About</a>
+          </ul>
+          <ul>
+            <a href="contact.html">Contact</a>
+          </ul>
+          <ul>
+            <a href="login.html">Sign In</a>
+          </ul>
+          <ul>
+            <a href="product-upload.html">Upload</a>
+          </ul>
+        </div>
+
+        <h1 class="title"><a href="../index.html">「ShopHonest」</a></h1>
+        <div id="icons" class="icons">
+          <ul>
+            <a href="#"><i class="bx bxl-instagram"></i></a>
+          </ul>
+          <ul>
+            <a href="#"><i class="bx bxl-twitter"></i></a>
+          </ul>
+          <ul>
+            <a href="#"><i class="bx bx-shopping-bag"></i></a>
+          </ul>
+        </div>
+      </nav>
+      <script src="../js/navbar.js"></script>
+      <hr />
+    </header>
+
+    <div class="login-container">
+      <h2>Sign in</h2>
+
+      <!-- Login Form -->
+      <form id="login-form">
+        <input
+          type="text"
+          id="name"
+          placeholder="Enter your username"
+          required
+        />
+        <input
+          type="password"
+          id="password"
+          placeholder="Enter your password"
+          required
+        />
+        <!-- Stay signed in checkbox -->
+        <div class="checkbox-container">
+          <input type="checkbox" id="stay-signed-in" />
+          <label for="stay-signed-in">Stay signed in</label>
+        </div>
+        <!-- Sign In Button -->
+        <button type="submit">Sign in</button>
+      </form>
+      <!-- Create Account Button -->
+      <button class="create-account-btn" onclick="location.href='signup.html'">
+        Create Account
+      </button>
+
+      <div class="alternative-action">
+        <p><a href="#">Forgot your password?</a></p>
+      </div>
+    </div>
+  </body>
+</html>

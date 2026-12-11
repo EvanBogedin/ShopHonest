@@ -1,0 +1,88 @@
+/* Header Styles */
+.header {
+  width: 100%;
+  background-color: transparent;
+  text-align: center;
+}
+
+.header-image {
+  width: calc(100% - 200px);
+  margin: 20px 20px;
+  height: auto;
+}
+
+/* Main Section Styles */
+.product-images {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  padding: 40px;
+}
+
+.group {
+  text-align: center;
+  width: 300px;
+  margin-bottom: 20px;
+}
+
+.clothing-item {
+  width: 100%;
+  height: auto;
+}
+
+.description {
+  font-family: "Crimson Text", serif;
+  font-size: 18px;
+  margin: 5px;
+  line-height: 0.2;
+  text-align: left;
+}
+
+.description span {
+  text-decoration: line-through;
+  color: #888;
+}
+
+/* Footer Styles */
+footer {
+  padding: 100px;
+  text-align: center;
+  font-family: "Kaisei Decol", sans-serif;
+}
+
+.footer-info h3 {
+  font-size: 18px;
+  margin: 50px;
+}
+
+.user-info {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
+
+.user-info input {
+  padding: 15px;
+  font-size: 16px;
+  width: 250px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-family: "Kaisei Decol", sans-serif;
+}
+
+.user-info button {
+  padding: 15px 20px;
+  font-size: 16px;
+  background-color: #000;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-family: "Kaisei Decol", sans-serif;
+}
+
+.user-info button:hover {
+  background-color: #444;
+}
